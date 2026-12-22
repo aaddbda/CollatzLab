@@ -3,7 +3,10 @@ message: "If you use CollatzLab in your research or formalization work, please c
 title: "CollatzLab: Modular Lean 4 formalization of Collatz bounds and density infrastructure"
 type: software
 authors:
-  - name: "canary-kwch"
+  - family-names: "Ke"
+    given-names: "Wangchaohong"
+    email: "kewangchaohong@gmail.com"
+    alias: "canary-kwch"
 version: "0.1.0"
 date-released: "2026-12-22"
 license: Apache-2.0
