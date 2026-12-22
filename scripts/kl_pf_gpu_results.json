@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "k": 17,
+      "mod_3_k": 129140163,
+      "m": 86093442,
+      "pf_lo": 0.89660864,
+      "pf_hi": 0.89661316,
+      "cert_alpha": 0.8964,
+      "exact_p": 2241,
+      "exact_q": 2500,
+      "exact_verified": true,
+      "elapsed_s": 8.347
+    },
+    {
+      "k": 18,
+      "mod_3_k": 387420489,
+      "m": 258280326,
+      "pf_lo": 0.90328656,
+      "pf_hi": 0.90329015,
+      "cert_alpha": 0.903,
+      "exact_p": 903,
+      "exact_q": 1000,
+      "exact_verified": true,
+      "elapsed_s": 31.891
+    }
+  ]
+}

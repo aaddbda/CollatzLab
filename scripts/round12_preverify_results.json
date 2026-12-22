@@ -1,0 +1,10 @@
+{
+  "samples": 100000000,
+  "threads": 24,
+  "B": 8,
+  "elapsed_sec": 0.159411,
+  "inclusion_err": 0,
+  "level1": {"max_nat_err": 3.66667e-08, "max_log_err": 0.0383986, "max_cf_err": 6.35085e-08, "emp_bad_frac": 0.00390625, "exact_bad_frac": 0.00390625},
+  "level2": {"max_nat_err": 3.09206e-07, "max_log_err": 0.0906972, "max_cf_err": 6.78006e-07, "emp_bad_frac": 0.00779724, "exact_bad_frac": 0.00779724},
+  "level3": {"max_nat_err": 1.51577e-06, "max_log_err": 0.11962, "max_cf_err": 5.46192e-06, "emp_bad_frac": 0.0116731, "exact_bad_frac": 0.011673}
+}

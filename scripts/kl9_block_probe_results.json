@@ -1,0 +1,58 @@
+{
+  "elapsed_sec": 1.9470290600002045,
+  "lp_experiments": [
+    {
+      "k": 2,
+      "s0_d1": 0.4365884,
+      "s0_d2_nonbranch": 0.4365884,
+      "s0_d2_all": 0.4365884,
+      "s1_d1": 0.4365884,
+      "s1_d2_all": 0.4365884,
+      "max_delta_over_d1": 0.0
+    },
+    {
+      "k": 3,
+      "s0_d1": 0.6112622,
+      "s0_d2_nonbranch": 0.6112622,
+      "s0_d2_all": 0.6112622,
+      "s1_d1": 0.6112622,
+      "s1_d2_all": 0.6112622,
+      "max_delta_over_d1": 0.0
+    },
+    {
+      "k": 4,
+      "s0_d1": 0.6891089,
+      "s0_d2_nonbranch": 0.6891089,
+      "s0_d2_all": 0.6891089,
+      "s1_d1": 0.6891089,
+      "s1_d2_all": 0.6891089,
+      "max_delta_over_d1": 0.0
+    },
+    {
+      "k": 5,
+      "s0_d1": 0.7335799,
+      "s0_d2_nonbranch": 0.7335799,
+      "s0_d2_all": 0.7335799,
+      "max_delta_over_d1": 0.0
+    }
+  ],
+  "cost_assessment": {
+    "KLCertK13": {
+      "mod": 1594323,
+      "m_rows": 1062882,
+      "verified_num_alpha": 0.8628,
+      "est_parallel_shards": "128 TreePart + 243 Shard (~375 files)",
+      "est_lake_build_min": "15-25 min",
+      "feasible_within_24core_30GiB": true
+    },
+    "GPU_k21": {
+      "mod": 10460353203,
+      "m_rows": 6973568802,
+      "fp24_single_buffer_GiB": 19.48,
+      "fp24_pingpong_GiB": 38.97,
+      "rx7900xt_vram_GiB": 20.0,
+      "host_ram_GiB": 30.0,
+      "requires_tiled_out_of_core_or_fp16": true
+    }
+  }
+}

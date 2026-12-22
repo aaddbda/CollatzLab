@@ -1,0 +1,13 @@
+{
+  "samples": 100000000,
+  "threads": 24,
+  "elapsed_sec": 0.208789,
+  "syr_div3_err": 0,
+  "odd_mod3_err": 0,
+  "ascent_err": 0,
+  "max_ascent_seen": 26,
+  "level1": {"emp_max": 0.666667, "linf_bound": 0.666667, "emp_l2": 0.555556, "l2_bound": 0.555556, "max_abs_err": 3.66667e-08, "l1_err": 7.33333e-08, "bounds_ok": true},
+  "level2": {"emp_max": 0.349206, "linf_bound": 0.349206, "emp_l2": 0.238095, "l2_bound": 0.249853, "max_abs_err": 3.09206e-07, "l1_err": 8.95556e-07, "bounds_ok": true},
+  "level3": {"emp_max": 0.17765, "linf_bound": 0.182918, "emp_l2": 0.09646, "l2_bound": 0.112368, "max_abs_err": 1.51577e-06, "l1_err": 9.66071e-06, "bounds_ok": true},
+  "level4": {"emp_max": 0.089732, "linf_bound": 0.095814, "emp_l2": 0.0378836, "l2_bound": 0.0505358, "max_abs_err": 5.44018e-06, "l1_err": 6.38393e-05, "bounds_ok": true}
+}

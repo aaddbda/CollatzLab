@@ -1,0 +1,6 @@
+{
+  "tight_affine_1e6_k30": true,
+  "samples_1e6": {"total_odd_ge3": 999999, "hit_080": 999999, "rate_080": 1, "hit_0795": 999999, "rate_0795": 1},
+  "samples_1e7": {"total_odd_ge3": 9999999, "hit_080": 9999999, "rate_080": 1, "hit_0795": 9999999, "rate_0795": 1},
+  "samples_1e8": {"total_odd_ge3": 99999999, "hit_080": 99999999, "rate_080": 1, "hit_0795": 99999999, "rate_0795": 1, "overflow": 0, "max_k_080": 426}
+}

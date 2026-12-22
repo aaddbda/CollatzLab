@@ -1,0 +1,18 @@
+{
+  "elapsed_sec": 0.10713505744934082,
+  "lte_ok": true,
+  "shift4_mod_ok": true,
+  "mod9_char_sum": {
+    "inv_violations": 0,
+    "ub_violations": 0,
+    "lb_violations": 0,
+    "max_S_over_tot_eta_ratio": 1.0000000000000002
+  },
+  "tao_poly_decay": {
+    "85_189_cube_times_9": 0.818679421602072,
+    "worst_t1_times_N_025": 1.9467434418209293,
+    "worst_t2_times_N_025": 3.1246945899469996e-14,
+    "worst_norm_times_N_0125": 1.3952574822665993
+  },
+  "verified": true
+}

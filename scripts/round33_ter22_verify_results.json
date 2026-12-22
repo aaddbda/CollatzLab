@@ -1,0 +1,20 @@
+{
+  "round": 33, "task": "TER-22", "module": "CollatzLab/TaoFineScaleMixing.lean",
+  "threads": 24, "tail_truncation_a_max": 80,
+  "odd_integers_swept": 99999999, "taoProb_mass_n8": 1,
+  "part1": {"osc_checks": 108, "osc_violations": 0, "mono_checks": 120,
+            "mono_violations": 0, "step_checks": 36, "step_violations": 0,
+            "charfn_checks": 6558, "charfn_violations": 0},
+  "part2": {"intervals_ok": 2, "intervals_violations": 0, "max_m": 5, "max_n": 5},
+  "part3": {"firstpass_checks": 399757202, "firstpass_violations": 0,
+            "sharp_annulus_checks": 199999998, "sharp_annulus_violations": 0,
+            "band_annulus_checks": 399999996, "band_annulus_violations": 0,
+            "sandwich_checks": 55930, "sandwich_violations": 0,
+            "fibers_enumerated": 167790, "fibers_nonempty": 86537, "fiber_elements": 184867,
+            "fiber_annulus_checks": 184867, "fiber_annulus_violations": 0,
+            "mass_identity_checks": 167790, "mass_identity_violations": 0},
+  "unresolved_trajectories": 31718,
+  "overflow_count": 0,
+  "violations": 0,
+  "verified": true
+}

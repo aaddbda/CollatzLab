@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use CollatzLab in your research or formalization work, please cite it as below."
+title: "CollatzLab: Modular Lean 4 formalization of Collatz bounds and density infrastructure"
+type: software
+authors:
+  - name: "canary-kwch"
+version: "0.1.0"
+date-released: "2026-12-22"
+license: Apache-2.0
+repository-code: "https://github.com/aaddbda/CollatzLab"
+url: "https://github.com/aaddbda/CollatzLab"
+keywords:
+  - collatz
+  - lean4
+  - mathlib
+  - number-theory
+  - formal-verification
+  - mathematics

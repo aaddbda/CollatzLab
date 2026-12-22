@@ -1,0 +1,22 @@
+{
+  "elapsed_sec": 0.0673122,
+  "check_A_1e8_odd": {
+    "samples": 100000000,
+    "syracuse_collatzT_mismatches": 0,
+    "v_hist_1_to_10": [50000000, 25000000, 12500000, 6250000, 3125000, 1562500, 781250, 390625, 195312, 97657],
+    "pair_hist_1_to_4_flat": [25000000, 12500000, 6250000, 3125000, 12500000, 6250000, 3125000, 1562500, 6250000, 3125000, 1562500, 781250, 3125000, 1562500, 781250, 390625]
+  },
+  "check_B_2adic_cylinders": {
+    "cylinder_checks": 1592,
+    "cylinder_failures": 0,
+    "preimage_checks": 32760,
+    "preimage_failures": 0
+  },
+  "check_C_mod1024_M100352": {
+    "uncertified_count": 64,
+    "survivors_checked": 6272,
+    "failed_survivors": 0,
+    "max_steps": 135,
+    "argmax_n": 35655
+  }
+}

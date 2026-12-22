@@ -1,0 +1,14 @@
+{
+  "n_odd_samples": 100000000,
+  "n_pullback_odd_samples": 20000000,
+  "elapsed_sec": 5.3546474390,
+  "overflow": 0,
+  "sharp_inv_violations": 0,
+  "fast_drop_violations": 0,
+  "shift4_inv_violations": 0,
+  "shift4_mod_violations": 0,
+  "pullback_sharp_violations": 0,
+  "pullback_plancherel_violations": 0,
+  "max_ratio_vs_sharp_rhs": 0.5750616363,
+  "verified": true
+}

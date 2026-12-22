@@ -1,0 +1,161 @@
+{
+  "convergents": [
+    {
+      "index": 0,
+      "a": 1,
+      "p": 1,
+      "q": 1,
+      "two_lt_three": true
+    },
+    {
+      "index": 1,
+      "a": 1,
+      "p": 2,
+      "q": 1,
+      "two_lt_three": false
+    },
+    {
+      "index": 2,
+      "a": 1,
+      "p": 3,
+      "q": 2,
+      "two_lt_three": true
+    },
+    {
+      "index": 3,
+      "a": 2,
+      "p": 8,
+      "q": 5,
+      "two_lt_three": false
+    },
+    {
+      "index": 4,
+      "a": 2,
+      "p": 19,
+      "q": 12,
+      "two_lt_three": true
+    },
+    {
+      "index": 5,
+      "a": 3,
+      "p": 65,
+      "q": 41,
+      "two_lt_three": false
+    },
+    {
+      "index": 6,
+      "a": 1,
+      "p": 84,
+      "q": 53,
+      "two_lt_three": true
+    },
+    {
+      "index": 7,
+      "a": 5,
+      "p": 485,
+      "q": 306,
+      "two_lt_three": false
+    },
+    {
+      "index": 8,
+      "a": 2,
+      "p": 1054,
+      "q": 665,
+      "two_lt_three": true
+    },
+    {
+      "index": 9,
+      "a": 23,
+      "p": 24727,
+      "q": 15601,
+      "two_lt_three": false
+    },
+    {
+      "index": 10,
+      "a": 2,
+      "p": 50508,
+      "q": 31867,
+      "two_lt_three": true
+    },
+    {
+      "index": 11,
+      "a": 2,
+      "p": 125743,
+      "q": 79335,
+      "two_lt_three": false
+    },
+    {
+      "index": 12,
+      "a": 1,
+      "p": 176251,
+      "q": 111202,
+      "two_lt_three": true
+    },
+    {
+      "index": 13,
+      "a": 1,
+      "p": 301994,
+      "q": 190537,
+      "two_lt_three": false
+    },
+    {
+      "index": 14,
+      "a": 55,
+      "p": 16785921,
+      "q": 10590737,
+      "two_lt_three": true
+    },
+    {
+      "index": 15,
+      "a": 1,
+      "p": 17087915,
+      "q": 10781274,
+      "two_lt_three": false
+    }
+  ],
+  "pair_A": {
+    "p_lo": 84,
+    "q_lo": 53,
+    "p_hi": 401,
+    "q_hi": 253,
+    "m_exact": 27114,
+    "M_A": 27200,
+    "k_bound": 306,
+    "N_bound": 485,
+    "descent_scan": {
+      "M_A": 27200,
+      "count_mod4_3": 6800,
+      "max_steps": 105,
+      "argmax_n": 10087
+    }
+  },
+  "pair_B": {
+    "p_lo": 1054,
+    "q_lo": 665,
+    "p_hi": 485,
+    "q_hi": 306,
+    "m_exact": 99781,
+    "M_B": 416000,
+    "k_bound": 971,
+    "N_bound": 1539
+  },
+  "pair_C_best_under_2e10": {
+    "p_lo": 176251,
+    "q_lo": 111202,
+    "p_hi": 125743,
+    "q_hi": 79335,
+    "m_threshold": 7216102493,
+    "k_bound": 190537,
+    "N_bound": 301994
+  },
+  "pair_C_semiconvergent_best_under_2e10": {
+    "p_lo": 176251,
+    "q_lo": 111202,
+    "p_hi": 125743,
+    "q_hi": 79335,
+    "t": 1,
+    "m_threshold": 7216102493,
+    "k_bound": 190537,
+    "N_bound": 301994
+  }
+}

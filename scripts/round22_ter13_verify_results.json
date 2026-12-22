@@ -1,0 +1,31 @@
+{
+  "verified": true,
+  "threads": 24,
+  "odd_samples": 100000000,
+  "odd_sample_valuation_checks": 400000000,
+  "overflow": 0,
+  "ap_annuli": 10,
+  "ap_checks": 51500,
+  "ap_violations": 0,
+  "bad_weight_checks": 4,
+  "bad_weight_violations": 0,
+  "bad_cardinality_violations": 0,
+  "slow_annulus_checks": 32,
+  "slow_annulus_violations": 0,
+  "contracting_annuli": 4,
+  "contraction_violations": 0,
+  "bounded_hit_checks": 60689,
+  "bounded_hit_violations": 0,
+  "bulk_landing_violations": 0,
+  "sharp_pullback_checks": 16,
+  "sharp_pullback_violations": 0,
+  "combined_checks": 16,
+  "combined_violations": 0,
+  "original_first_drop_claim": {"counterexample_verified": true, "x": 85, "c": 1, "K": 2, "theta": 1, "M": 84, "M_prime": 85, "first_drop": 64, "claimed_upper_bound": 18},
+  "by_m": [
+    {"m": 1, "bad_lists": 4, "bad_weight": 0.3125, "slow_samples": 31250000, "contracting_slow": 7813, "contracting_fast": 7, "contracting_bulk": 17180},
+    {"m": 2, "bad_lists": 84, "bad_weight": 0.25390625, "slow_samples": 25390626, "contracting_slow": 19038, "contracting_fast": 410, "contracting_bulk": 55552},
+    {"m": 3, "bad_lists": 2002, "bad_weight": 0.21197509765625, "slow_samples": 21197522, "contracting_slow": 52987, "contracting_fast": 5160, "contracting_bulk": 191853},
+    {"m": 4, "bad_lists": 50388, "bad_weight": 0.179641723632812, "slow_samples": 17964117, "contracting_slow": 179662, "contracting_fast": 55112, "contracting_bulk": 765226}
+  ]
+}

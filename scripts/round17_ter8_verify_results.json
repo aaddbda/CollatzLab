@@ -1,0 +1,17 @@
+{
+  "odd_samples": 100000000,
+  "total_N": 200000000,
+  "elapsed_sec": 4.936813989,
+  "overflow": 0,
+  "id_mismatch": 0,
+  "offset_violations": 0,
+  "fast_drop_violations": 0,
+  "pullback_N": 20000000,
+  "pullback_violations": 0,
+  "worst_pullback_ratio": 0.2872392029,
+  "korec_theta": 0.8,
+  "korec_exc_count": 0,
+  "korec_exc_harmonic_sum": 0,
+  "theoretical_annulus_ratio": 0.25,
+  "observed_annulus_ratios": [0.1678759991, 0.1751630649, 0.1851440244, 0.1964027187, 0.1095586855]
+}

@@ -1,0 +1,30 @@
+{
+  "annuli": [
+    {"M":8388608,"M_prime":8975810,"predicate":"true","W":16.5196008774,"top":0.0766177086094,"odd_density":1,"natural_density":1,"averaged_ratio":0.965058736661,"pointwise_max":0.965058736661,"residue_bound_ratio":0.940610614254},
+    {"M":8388608,"M_prime":8975810,"predicate":"64/16","W":8.90274928036,"top":0.0766177086094,"odd_density":0.999534845352,"natural_density":0.999070882797,"averaged_ratio":1.79072020917,"pointwise_max":1.79072606122,"residue_bound_ratio":0.94063094925},
+    {"M":8388608,"M_prime":8975810,"predicate":"256/24","W":6.15678638088,"top":0.0764520077167,"odd_density":0.984812021255,"natural_density":0.973920583725,"averaged_ratio":2.56206986755,"pointwise_max":2.5837644296,"residue_bound_ratio":0.944983622473},
+    {"M":33554432,"M_prime":35903242,"predicate":"true","W":17.9058951938,"top":0.0829959487022,"odd_density":1,"natural_density":1,"averaged_ratio":0.967763930619,"pointwise_max":0.967763930619,"residue_bound_ratio":0.945323519656},
+    {"M":33554432,"M_prime":35903242,"predicate":"64/16","W":10.2890435968,"top":0.0829959487022,"odd_density":0.999883711338,"natural_density":0.999767720699,"averaged_ratio":1.6841875876,"pointwise_max":1.6841875876,"residue_bound_ratio":0.945323519656},
+    {"M":33554432,"M_prime":35903242,"predicate":"256/24","W":7.53950710635,"top":0.0829732393332,"odd_density":0.995632112026,"natural_density":0.991917073727,"averaged_ratio":2.29409071667,"pointwise_max":2.29777028752,"residue_bound_ratio":0.946551559481},
+    {"M":134217728,"M_prime":143612968,"predicate":"true","W":19.2921895437,"top":0.0893301659127,"odd_density":1,"natural_density":1,"averaged_ratio":0.970080344311,"pointwise_max":0.970080344311,"residue_bound_ratio":0.949259923552},
+    {"M":134217728,"M_prime":143612968,"predicate":"64/16","W":11.6753379467,"top":0.0893301659127,"odd_density":0.999970927835,"natural_density":0.999941930175,"averaged_ratio":1.60294922173,"pointwise_max":1.60294922173,"residue_bound_ratio":0.949259923552},
+    {"M":134217728,"M_prime":143612968,"predicate":"256/24","W":8.92524873783,"top":0.0893272452852,"odd_density":0.998845085502,"natural_density":0.997751750052,"averaged_ratio":2.09626196464,"pointwise_max":2.09678728449,"residue_bound_ratio":0.949517670446}
+  ],
+  "low_weight_branch_cases":6,
+  "odd_retained":{"true":100000000,"64/16":99998049,"256/24":99921974},
+  "schedule_gamma_range":"0 < gamma <= 1",
+  "schedule_constants":{"D":0,"K0":1,"C":1},
+  "schedule": [
+    {"log2_M":540,"harmonic_ratio_lower":1,"top_upper_gap_from_one":0.153893051668,"log10_residue_coefficient_times_log_upper":-87.133719487,"peeled_margin":1},
+    {"log2_M":1080,"harmonic_ratio_lower":1,"top_upper_gap_from_one":0.0236830713517,"log10_residue_coefficient_times_log_upper":-177.141688191,"peeled_margin":1},
+    {"log2_M":2880,"harmonic_ratio_lower":1,"top_upper_gap_from_one":4.62559987338e-05,"log10_residue_coefficient_times_log_upper":-477.745715122,"peeled_margin":1},
+    {"log2_M":5760,"harmonic_ratio_lower":1,"top_upper_gap_from_one":2.13961741886e-09,"log10_residue_coefficient_times_log_upper":-959.092678189,"peeled_margin":1},
+    {"log2_M":10000,"harmonic_ratio_lower":1,"top_upper_gap_from_one":8.881784197e-16,"log10_residue_coefficient_times_log_upper":-1669.28389044,"peeled_margin":1}
+  ],
+  "proxy_slice_parameters":{"m":1,"K":5,"gamma":1,"C":1,"D":30,"K0":1},
+  "threads":24,
+  "odd_samples":100000000,
+  "overflow_count":0,
+  "violations":0,
+  "verified":true
+}

@@ -1,0 +1,24 @@
+{
+  "elapsed_sec": 2.30954,
+  "odd_samples": 100000000,
+  "check1_tao_syr": {
+    "mismatch_off": 0,
+    "mismatch_div3": 0,
+    "mismatch_tao": 0,
+    "mismatch_rec": 0
+  },
+  "check2_conv_1179648": {
+    "M": 1179648,
+    "d2_1": true,
+    "d4_3": true,
+    "d5_11": true,
+    "d5_23": true,
+    "total_uncert_mod65536": 2114,
+    "shard_uncert_sum": 2114,
+    "shard_uncert": {"7": 79, "39": 316, "15": 79, "47": 316, "27": 316, "59": 79, "31": 316, "63": 613},
+    "survivors_checked": 38052,
+    "failures": 0,
+    "max_steps_among_survivors": 224,
+    "argmax_n": 1126015
+  }
+}

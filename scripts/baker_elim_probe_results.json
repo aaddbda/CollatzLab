@@ -1,0 +1,11 @@
+{
+  "elapsed_sec": 0.010574345999884827,
+  "first_a_2pow100_a20_lt_2powa_minus1": 261,
+  "a_190537_chain_ok": true,
+  "a_190537_log2_lhs": 450.7942330686543,
+  "a_190537_log2_rhs": 190537,
+  "a_190537_bit_margin": 190086.20576693135,
+  "rhin_min_K_required_m4": 0.058658998501669245,
+  "trunc_exact_bound_ok": true,
+  "trunc_worst_ratio_vs_n2mB": 0.6666666666666666
+}

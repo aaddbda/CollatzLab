@@ -1,0 +1,6374 @@
+{
+  "verified": true,
+  "threads": 24,
+  "odd_samples": 100000000,
+  "odd_samples_including_image_cutoffs": 150000000,
+  "sparse_odd_samples": 260433,
+  "overflow_count": 0,
+  "violations": 0,
+  "point_violations": 0,
+  "source_cutoffs": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    20,
+    21,
+    22,
+    85,
+    1000,
+    10000,
+    100000,
+    1000000,
+    10000000,
+    100000000,
+    200000000
+  ],
+  "max_image_cutoff": 300000000,
+  "point_mask_checks": 100000000,
+  "point_composed_cutoff_checks": 100000000,
+  "point_transfer_checks": 65625000,
+  "aggregate_checks": 2468,
+  "check_counts": {
+    "coprime_coverage": 1,
+    "source_histograms": 1,
+    "composed_cutoffs": 16,
+    "p1_four_slice_renorm": 32,
+    "p1_four_two_six": 32,
+    "p2_two_four_six": 32,
+    "signed_slice": 352,
+    "slice_mass": 352,
+    "source_image_lift_bijection": 256,
+    "image_parent_residue": 352,
+    "p2_common_phase": 32,
+    "parseval": 288,
+    "empty_mass": 288,
+    "independent_full_crt_count": 96,
+    "explicit_parameters": 96,
+    "p2_polarization": 48,
+    "p2_weighted_cauchy_schwarz": 48,
+    "p2_explicit_real_product": 48,
+    "p1_polarization": 48,
+    "p1_weighted_cauchy_schwarz": 48,
+    "table_coverage": 1,
+    "scan_coverage": 1
+  },
+  "check_violations": {
+    "coprime_coverage": 0,
+    "source_histograms": 0,
+    "composed_cutoffs": 0,
+    "p1_four_slice_renorm": 0,
+    "p1_four_two_six": 0,
+    "p2_two_four_six": 0,
+    "signed_slice": 0,
+    "slice_mass": 0,
+    "source_image_lift_bijection": 0,
+    "image_parent_residue": 0,
+    "p2_common_phase": 0,
+    "parseval": 0,
+    "empty_mass": 0,
+    "independent_full_crt_count": 0,
+    "explicit_parameters": 0,
+    "p2_polarization": 0,
+    "p2_weighted_cauchy_schwarz": 0,
+    "p2_explicit_real_product": 0,
+    "p1_polarization": 0,
+    "p1_weighted_cauchy_schwarz": 0,
+    "table_coverage": 0,
+    "scan_coverage": 0
+  },
+  "sparse_mask": "Inverse shift4 roots congruent to 1 or 3 modulo 2048.",
+  "sparse_scope": "Affine identities use the source mask and its valuation-specific Syracuse pushforward. Direct sparse image rows test the signed slice formulas and bounds separately.",
+  "cross_term": "2 Re(S_i conjugate(S_j)); null ratios have zero denominator.",
+  "table": [
+    {
+      "cutoff": 0,
+      "parent": 2,
+      "variant": "full",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 0,
+      "parent": 1,
+      "variant": "full",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 0,
+      "parent": 2,
+      "variant": "transported",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 0,
+      "parent": 1,
+      "variant": "transported",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 0,
+      "parent": 2,
+      "variant": "direct_sparse_image",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 0,
+      "parent": 1,
+      "variant": "direct_sparse_image",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 1,
+      "parent": 2,
+      "variant": "full",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 1,
+      "parent": 1,
+      "variant": "full",
+      "mass": 1,
+      "slice_masses": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 1,
+      "parent": 2,
+      "variant": "transported",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 1,
+      "parent": 1,
+      "variant": "transported",
+      "mass": 1,
+      "slice_masses": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 1,
+      "parent": 2,
+      "variant": "direct_sparse_image",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 1,
+      "parent": 1,
+      "variant": "direct_sparse_image",
+      "mass": 1,
+      "slice_masses": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 4,
+      "parent": 2,
+      "variant": "full",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 4,
+      "parent": 1,
+      "variant": "full",
+      "mass": 1,
+      "slice_masses": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 4,
+      "parent": 2,
+      "variant": "transported",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 4,
+      "parent": 1,
+      "variant": "transported",
+      "mass": 1,
+      "slice_masses": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 4,
+      "parent": 2,
+      "variant": "direct_sparse_image",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 4,
+      "parent": 1,
+      "variant": "direct_sparse_image",
+      "mass": 1,
+      "slice_masses": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 5,
+      "parent": 2,
+      "variant": "full",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 5,
+      "parent": 1,
+      "variant": "full",
+      "mass": 1,
+      "slice_masses": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 5,
+      "parent": 2,
+      "variant": "transported",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 5,
+      "parent": 1,
+      "variant": "transported",
+      "mass": 1,
+      "slice_masses": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 5,
+      "parent": 2,
+      "variant": "direct_sparse_image",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 5,
+      "parent": 1,
+      "variant": "direct_sparse_image",
+      "mass": 1,
+      "slice_masses": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 6,
+      "parent": 2,
+      "variant": "full",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 6,
+      "parent": 1,
+      "variant": "full",
+      "mass": 1,
+      "slice_masses": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 6,
+      "parent": 2,
+      "variant": "transported",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 6,
+      "parent": 1,
+      "variant": "transported",
+      "mass": 1,
+      "slice_masses": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 6,
+      "parent": 2,
+      "variant": "direct_sparse_image",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 6,
+      "parent": 1,
+      "variant": "direct_sparse_image",
+      "mass": 1,
+      "slice_masses": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 20,
+      "parent": 2,
+      "variant": "full",
+      "mass": 2,
+      "slice_masses": [
+        1,
+        1
+      ],
+      "slice_characters": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/4",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/4",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/4"
+    },
+    {
+      "cutoff": 20,
+      "parent": 1,
+      "variant": "full",
+      "mass": 4,
+      "slice_masses": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "slice_characters": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 3,
+      "joint": 1,
+      "normalized_joint_energy": "1/16",
+      "weighted_level3_variance": "5/12",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/16",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-1/8",
+          "over_pair_diagonal": "-1"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/16",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": -2,
+      "total_cross_over_diagonal": "-2/3",
+      "total_cross_over_mass_squared": "-1/8"
+    },
+    {
+      "cutoff": 20,
+      "parent": 2,
+      "variant": "transported",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 20,
+      "parent": 1,
+      "variant": "transported",
+      "mass": 2,
+      "slice_masses": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/4",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/4",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/4"
+    },
+    {
+      "cutoff": 20,
+      "parent": 2,
+      "variant": "direct_sparse_image",
+      "mass": 1,
+      "slice_masses": [
+        0,
+        1
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 20,
+      "parent": 1,
+      "variant": "direct_sparse_image",
+      "mass": 2,
+      "slice_masses": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/4",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/4",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/4"
+    },
+    {
+      "cutoff": 21,
+      "parent": 2,
+      "variant": "full",
+      "mass": 2,
+      "slice_masses": [
+        1,
+        1
+      ],
+      "slice_characters": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/4",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/4",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/4"
+    },
+    {
+      "cutoff": 21,
+      "parent": 1,
+      "variant": "full",
+      "mass": 4,
+      "slice_masses": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "slice_characters": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 3,
+      "joint": 1,
+      "normalized_joint_energy": "1/16",
+      "weighted_level3_variance": "5/12",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/16",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-1/8",
+          "over_pair_diagonal": "-1"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/16",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": -2,
+      "total_cross_over_diagonal": "-2/3",
+      "total_cross_over_mass_squared": "-1/8"
+    },
+    {
+      "cutoff": 21,
+      "parent": 2,
+      "variant": "transported",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 21,
+      "parent": 1,
+      "variant": "transported",
+      "mass": 2,
+      "slice_masses": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/4",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/4",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/4"
+    },
+    {
+      "cutoff": 21,
+      "parent": 2,
+      "variant": "direct_sparse_image",
+      "mass": 1,
+      "slice_masses": [
+        0,
+        1
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 21,
+      "parent": 1,
+      "variant": "direct_sparse_image",
+      "mass": 2,
+      "slice_masses": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/4",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/4",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/4"
+    },
+    {
+      "cutoff": 22,
+      "parent": 2,
+      "variant": "full",
+      "mass": 2,
+      "slice_masses": [
+        1,
+        1
+      ],
+      "slice_characters": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/4",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/4",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/4"
+    },
+    {
+      "cutoff": 22,
+      "parent": 1,
+      "variant": "full",
+      "mass": 4,
+      "slice_masses": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "slice_characters": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 3,
+      "joint": 1,
+      "normalized_joint_energy": "1/16",
+      "weighted_level3_variance": "5/12",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/16",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-1/8",
+          "over_pair_diagonal": "-1"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/16",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": -2,
+      "total_cross_over_diagonal": "-2/3",
+      "total_cross_over_mass_squared": "-1/8"
+    },
+    {
+      "cutoff": 22,
+      "parent": 2,
+      "variant": "transported",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 22,
+      "parent": 1,
+      "variant": "transported",
+      "mass": 2,
+      "slice_masses": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/4",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/4",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/4"
+    },
+    {
+      "cutoff": 22,
+      "parent": 2,
+      "variant": "direct_sparse_image",
+      "mass": 1,
+      "slice_masses": [
+        0,
+        1
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 22,
+      "parent": 1,
+      "variant": "direct_sparse_image",
+      "mass": 2,
+      "slice_masses": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/4",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/4",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/4"
+    },
+    {
+      "cutoff": 85,
+      "parent": 2,
+      "variant": "full",
+      "mass": 10,
+      "slice_masses": [
+        7,
+        3
+      ],
+      "slice_characters": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1/100",
+      "weighted_level3_variance": "1/105",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 85,
+      "parent": 1,
+      "variant": "full",
+      "mass": 14,
+      "slice_masses": [
+        7,
+        4,
+        2,
+        1
+      ],
+      "slice_characters": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "diagonal": 4,
+      "joint": 1,
+      "normalized_joint_energy": "1/196",
+      "weighted_level3_variance": "53/588",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/196",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/196",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/196",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-1/98",
+          "over_pair_diagonal": "-1"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 2,
+          "over_mass_squared": "1/98",
+          "over_pair_diagonal": "1"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-1/98",
+          "over_pair_diagonal": "-1"
+        }
+      ],
+      "total_cross_term": -3,
+      "total_cross_over_diagonal": "-3/4",
+      "total_cross_over_mass_squared": "-3/196"
+    },
+    {
+      "cutoff": 85,
+      "parent": 2,
+      "variant": "transported",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 85,
+      "parent": 1,
+      "variant": "transported",
+      "mass": 2,
+      "slice_masses": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/4",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/4",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/4"
+    },
+    {
+      "cutoff": 85,
+      "parent": 2,
+      "variant": "direct_sparse_image",
+      "mass": 2,
+      "slice_masses": [
+        1,
+        1
+      ],
+      "slice_characters": [
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 4,
+      "normalized_joint_energy": "1",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 2,
+          "over_mass_squared": "1/2",
+          "over_pair_diagonal": "1"
+        }
+      ],
+      "total_cross_term": 2,
+      "total_cross_over_diagonal": "1",
+      "total_cross_over_mass_squared": "1/2"
+    },
+    {
+      "cutoff": 85,
+      "parent": 1,
+      "variant": "direct_sparse_image",
+      "mass": 2,
+      "slice_masses": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/4",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/4",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/4"
+    },
+    {
+      "cutoff": 1000,
+      "parent": 2,
+      "variant": "full",
+      "mass": 124,
+      "slice_masses": [
+        83,
+        41
+      ],
+      "slice_characters": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/15376",
+      "weighted_level3_variance": "2/10209",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/15376",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/15376"
+    },
+    {
+      "cutoff": 1000,
+      "parent": 1,
+      "variant": "full",
+      "mass": 157,
+      "slice_masses": [
+        83,
+        42,
+        21,
+        11
+      ],
+      "slice_characters": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 4,
+      "normalized_joint_energy": "4/24649",
+      "weighted_level3_variance": "188/430023",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 2,
+          "over_mass_squared": "2/24649",
+          "over_pair_diagonal": "1"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": 2,
+      "total_cross_over_diagonal": "1",
+      "total_cross_over_mass_squared": "2/24649"
+    },
+    {
+      "cutoff": 1000,
+      "parent": 2,
+      "variant": "transported",
+      "mass": 0,
+      "slice_masses": [
+        0,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 0,
+      "joint": 0,
+      "normalized_joint_energy": null,
+      "weighted_level3_variance": null,
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": null,
+          "over_pair_diagonal": null
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": null,
+      "total_cross_over_mass_squared": null
+    },
+    {
+      "cutoff": 1000,
+      "parent": 1,
+      "variant": "transported",
+      "mass": 2,
+      "slice_masses": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/4",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/4",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/4"
+    },
+    {
+      "cutoff": 1000,
+      "parent": 2,
+      "variant": "direct_sparse_image",
+      "mass": 4,
+      "slice_masses": [
+        2,
+        2
+      ],
+      "slice_characters": [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/16",
+      "weighted_level3_variance": "1/6",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/16",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/16"
+    },
+    {
+      "cutoff": 1000,
+      "parent": 1,
+      "variant": "direct_sparse_image",
+      "mass": 2,
+      "slice_masses": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/4",
+      "weighted_level3_variance": "2/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/4",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/4"
+    },
+    {
+      "cutoff": 10000,
+      "parent": 2,
+      "variant": "full",
+      "mass": 1249,
+      "slice_masses": [
+        833,
+        416
+      ],
+      "slice_characters": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/1560001",
+      "weighted_level3_variance": "1/519792",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/1560001",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/1560001"
+    },
+    {
+      "cutoff": 10000,
+      "parent": 1,
+      "variant": "full",
+      "mass": 1563,
+      "slice_masses": [
+        833,
+        417,
+        209,
+        104
+      ],
+      "slice_characters": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "diagonal": 3,
+      "joint": 3,
+      "normalized_joint_energy": "1/814323",
+      "weighted_level3_variance": "31385/4716635924",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/2442969",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 2,
+          "over_mass_squared": "2/2442969",
+          "over_pair_diagonal": "1"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/2442969",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 10000,
+      "parent": 2,
+      "variant": "transported",
+      "mass": 3,
+      "slice_masses": [
+        2,
+        1
+      ],
+      "slice_characters": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 0,
+      "normalized_joint_energy": "0",
+      "weighted_level3_variance": "1/3",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-2/9",
+          "over_pair_diagonal": "-1"
+        }
+      ],
+      "total_cross_term": -2,
+      "total_cross_over_diagonal": "-1",
+      "total_cross_over_mass_squared": "-2/9"
+    },
+    {
+      "cutoff": 10000,
+      "parent": 1,
+      "variant": "transported",
+      "mass": 5,
+      "slice_masses": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "slice_characters": [
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "diagonal": 4,
+      "joint": 1,
+      "normalized_joint_energy": "1/25",
+      "weighted_level3_variance": "7/15",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-2/25",
+          "over_pair_diagonal": "-1"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 2,
+          "over_mass_squared": "2/25",
+          "over_pair_diagonal": "1"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/25",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-2/25",
+          "over_pair_diagonal": "-1"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/25",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/25",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -3,
+      "total_cross_over_diagonal": "-3/4",
+      "total_cross_over_mass_squared": "-3/25"
+    },
+    {
+      "cutoff": 10000,
+      "parent": 2,
+      "variant": "direct_sparse_image",
+      "mass": 7,
+      "slice_masses": [
+        4,
+        3
+      ],
+      "slice_characters": [
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 1,
+      "joint": 1,
+      "normalized_joint_energy": "1/49",
+      "weighted_level3_variance": "1/42",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 10000,
+      "parent": 1,
+      "variant": "direct_sparse_image",
+      "mass": 6,
+      "slice_masses": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "slice_characters": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "diagonal": 3,
+      "joint": 3,
+      "normalized_joint_energy": "1/12",
+      "weighted_level3_variance": "1/3",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/36",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/36",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 2,
+          "over_mass_squared": "1/18",
+          "over_pair_diagonal": "1"
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 100000,
+      "parent": 2,
+      "variant": "full",
+      "mass": 12499,
+      "slice_masses": [
+        8333,
+        4166
+      ],
+      "slice_characters": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/156225001",
+      "weighted_level3_variance": "1/52072917",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/156225001",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/156225001"
+    },
+    {
+      "cutoff": 100000,
+      "parent": 1,
+      "variant": "full",
+      "mass": 15626,
+      "slice_masses": [
+        8333,
+        4167,
+        2084,
+        1042
+      ],
+      "slice_characters": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "diagonal": 3,
+      "joint": 1,
+      "normalized_joint_energy": "1/244171876",
+      "weighted_level3_variance": "27083/407041017708",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/244171876",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/244171876",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-1/122085938",
+          "over_pair_diagonal": "-1"
+        }
+      ],
+      "total_cross_term": -2,
+      "total_cross_over_diagonal": "-2/3",
+      "total_cross_over_mass_squared": "-1/122085938"
+    },
+    {
+      "cutoff": 100000,
+      "parent": 2,
+      "variant": "transported",
+      "mass": 32,
+      "slice_masses": [
+        16,
+        16
+      ],
+      "slice_characters": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/1024",
+      "weighted_level3_variance": "1/384",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/1024",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/1024"
+    },
+    {
+      "cutoff": 100000,
+      "parent": 1,
+      "variant": "transported",
+      "mass": 42,
+      "slice_masses": [
+        16,
+        17,
+        5,
+        4
+      ],
+      "slice_characters": [
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "diagonal": 4,
+      "joint": 0,
+      "normalized_joint_energy": "0",
+      "weighted_level3_variance": "37/4080",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-1/882",
+          "over_pair_diagonal": "-1"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/1764",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/1764",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/1764",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/1764",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-1/882",
+          "over_pair_diagonal": "-1"
+        }
+      ],
+      "total_cross_term": -4,
+      "total_cross_over_diagonal": "-1",
+      "total_cross_over_mass_squared": "-1/441"
+    },
+    {
+      "cutoff": 100000,
+      "parent": 2,
+      "variant": "direct_sparse_image",
+      "mass": 36,
+      "slice_masses": [
+        24,
+        12
+      ],
+      "slice_characters": [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "diagonal": 6,
+      "joint": 9,
+      "normalized_joint_energy": "1/144",
+      "weighted_level3_variance": "1/144",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 3,
+          "over_mass_squared": "1/432",
+          "over_pair_diagonal": "1/2"
+        }
+      ],
+      "total_cross_term": 3,
+      "total_cross_over_diagonal": "1/2",
+      "total_cross_over_mass_squared": "1/432"
+    },
+    {
+      "cutoff": 100000,
+      "parent": 1,
+      "variant": "direct_sparse_image",
+      "mass": 47,
+      "slice_masses": [
+        24,
+        13,
+        5,
+        5
+      ],
+      "slice_characters": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          -2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "diagonal": 18,
+      "joint": 4,
+      "normalized_joint_energy": "4/2209",
+      "weighted_level3_variance": "175/7332",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 6,
+          "over_mass_squared": "6/2209",
+          "over_pair_diagonal": "6/13"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": -6,
+          "over_mass_squared": "-6/2209",
+          "over_pair_diagonal": "-3/5"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": -6,
+          "over_mass_squared": "-6/2209",
+          "over_pair_diagonal": "-6/13"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-2/2209",
+          "over_pair_diagonal": "-2/5"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": -8,
+          "over_mass_squared": "-8/2209",
+          "over_pair_diagonal": "-1"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 2,
+          "over_mass_squared": "2/2209",
+          "over_pair_diagonal": "2/5"
+        }
+      ],
+      "total_cross_term": -14,
+      "total_cross_over_diagonal": "-7/9",
+      "total_cross_over_mass_squared": "-14/2209"
+    },
+    {
+      "cutoff": 1000000,
+      "parent": 2,
+      "variant": "full",
+      "mass": 124999,
+      "slice_masses": [
+        83333,
+        41666
+      ],
+      "slice_characters": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/15624750001",
+      "weighted_level3_variance": "1/5208229167",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/15624750001",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/15624750001"
+    },
+    {
+      "cutoff": 1000000,
+      "parent": 1,
+      "variant": "full",
+      "mass": 156251,
+      "slice_masses": [
+        83333,
+        41667,
+        20834,
+        10417
+      ],
+      "slice_characters": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "diagonal": 3,
+      "joint": 1,
+      "normalized_joint_energy": "1/24414375001",
+      "weighted_level3_variance": "270833/406915039083333",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/24414375001",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/24414375001",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-2/24414375001",
+          "over_pair_diagonal": "-1"
+        }
+      ],
+      "total_cross_term": -2,
+      "total_cross_over_diagonal": "-2/3",
+      "total_cross_over_mass_squared": "-2/24414375001"
+    },
+    {
+      "cutoff": 1000000,
+      "parent": 2,
+      "variant": "transported",
+      "mass": 326,
+      "slice_masses": [
+        163,
+        163
+      ],
+      "slice_characters": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/106276",
+      "weighted_level3_variance": "2/79707",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/106276",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/106276"
+    },
+    {
+      "cutoff": 1000000,
+      "parent": 1,
+      "variant": "transported",
+      "mass": 408,
+      "slice_masses": [
+        163,
+        163,
+        41,
+        41
+      ],
+      "slice_characters": [
+        [
+          -1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "diagonal": 4,
+      "joint": 3,
+      "normalized_joint_energy": "1/55488",
+      "weighted_level3_variance": "2/20049",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/166464",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/166464",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/166464",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/166464",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-1/83232",
+          "over_pair_diagonal": "-1"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/166464",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/4",
+      "total_cross_over_mass_squared": "-1/166464"
+    },
+    {
+      "cutoff": 1000000,
+      "parent": 2,
+      "variant": "direct_sparse_image",
+      "mass": 328,
+      "slice_masses": [
+        218,
+        110
+      ],
+      "slice_characters": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/107584",
+      "weighted_level3_variance": "1/35970",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/107584",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/107584"
+    },
+    {
+      "cutoff": 1000000,
+      "parent": 1,
+      "variant": "direct_sparse_image",
+      "mass": 415,
+      "slice_masses": [
+        220,
+        111,
+        55,
+        29
+      ],
+      "slice_characters": [
+        [
+          -2,
+          0
+        ],
+        [
+          -1,
+          -2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -2,
+          1
+        ]
+      ],
+      "diagonal": 15,
+      "joint": 25,
+      "normalized_joint_energy": "1/6889",
+      "weighted_level3_variance": "35972/73473675",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 2,
+          "over_mass_squared": "2/172225",
+          "over_pair_diagonal": "2/5"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 10,
+          "over_mass_squared": "2/34445",
+          "over_pair_diagonal": "10/11"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -3,
+          "over_mass_squared": "-3/172225",
+          "over_pair_diagonal": "-3/4"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": -3,
+          "over_mass_squared": "-3/172225",
+          "over_pair_diagonal": "-3/10"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 4,
+          "over_mass_squared": "4/172225",
+          "over_pair_diagonal": "1/2"
+        }
+      ],
+      "total_cross_term": 10,
+      "total_cross_over_diagonal": "2/3",
+      "total_cross_over_mass_squared": "2/34445"
+    },
+    {
+      "cutoff": 10000000,
+      "parent": 2,
+      "variant": "full",
+      "mass": 1249999,
+      "slice_masses": [
+        833333,
+        416666
+      ],
+      "slice_characters": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/1562497500001",
+      "weighted_level3_variance": "1/520832291667",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/1562497500001",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/1562497500001"
+    },
+    {
+      "cutoff": 10000000,
+      "parent": 1,
+      "variant": "full",
+      "mass": 1562501,
+      "slice_masses": [
+        833333,
+        416667,
+        208334,
+        104167
+      ],
+      "slice_characters": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "diagonal": 3,
+      "joint": 1,
+      "normalized_joint_energy": "1/2441409375001",
+      "weighted_level3_variance": "2708333/406902441406458333",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/2441409375001",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/2441409375001",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-2/2441409375001",
+          "over_pair_diagonal": "-1"
+        }
+      ],
+      "total_cross_term": -2,
+      "total_cross_over_diagonal": "-2/3",
+      "total_cross_over_mass_squared": "-2/2441409375001"
+    },
+    {
+      "cutoff": 10000000,
+      "parent": 2,
+      "variant": "transported",
+      "mass": 3255,
+      "slice_masses": [
+        1628,
+        1627
+      ],
+      "slice_characters": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 0,
+      "normalized_joint_energy": "0",
+      "weighted_level3_variance": "1/3973134",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-2/10595025",
+          "over_pair_diagonal": "-1"
+        }
+      ],
+      "total_cross_term": -2,
+      "total_cross_over_diagonal": "-1",
+      "total_cross_over_mass_squared": "-2/10595025"
+    },
+    {
+      "cutoff": 10000000,
+      "parent": 1,
+      "variant": "transported",
+      "mass": 4069,
+      "slice_masses": [
+        1627,
+        1628,
+        407,
+        407
+      ],
+      "slice_characters": [
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "diagonal": 4,
+      "joint": 1,
+      "normalized_joint_energy": "1/16556761",
+      "weighted_level3_variance": "16271/16166682246",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-2/16556761",
+          "over_pair_diagonal": "-1"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/16556761",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/16556761",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/16556761",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/16556761",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/16556761",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -3,
+      "total_cross_over_diagonal": "-3/4",
+      "total_cross_over_mass_squared": "-3/16556761"
+    },
+    {
+      "cutoff": 10000000,
+      "parent": 2,
+      "variant": "direct_sparse_image",
+      "mass": 3258,
+      "slice_masses": [
+        2172,
+        1086
+      ],
+      "slice_characters": [
+        [
+          2,
+          1
+        ],
+        [
+          -1,
+          -2
+        ]
+      ],
+      "diagonal": 6,
+      "joint": 9,
+      "normalized_joint_energy": "1/1179396",
+      "weighted_level3_variance": "1/1179396",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 3,
+          "over_mass_squared": "1/3538188",
+          "over_pair_diagonal": "1/2"
+        }
+      ],
+      "total_cross_term": 3,
+      "total_cross_over_diagonal": "1/2",
+      "total_cross_over_mass_squared": "1/3538188"
+    },
+    {
+      "cutoff": 10000000,
+      "parent": 1,
+      "variant": "direct_sparse_image",
+      "mass": 4075,
+      "slice_masses": [
+        2172,
+        1087,
+        544,
+        272
+      ],
+      "slice_characters": [
+        [
+          -2,
+          -1
+        ],
+        [
+          -2,
+          -3
+        ],
+        [
+          -5,
+          -3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "diagonal": 33,
+      "joint": 31,
+      "normalized_joint_energy": "31/16605625",
+      "weighted_level3_variance": "6149249/654223124400",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": -3,
+          "over_mass_squared": "-3/16605625",
+          "over_pair_diagonal": "-3/10"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": -6,
+          "over_mass_squared": "-6/16605625",
+          "over_pair_diagonal": "-3/11"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 6,
+          "over_mass_squared": "6/16605625",
+          "over_pair_diagonal": "6/7"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 23,
+          "over_mass_squared": "23/16605625",
+          "over_pair_diagonal": "23/26"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": -8,
+          "over_mass_squared": "-8/16605625",
+          "over_pair_diagonal": "-8/11"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": -14,
+          "over_mass_squared": "-14/16605625",
+          "over_pair_diagonal": "-14/23"
+        }
+      ],
+      "total_cross_term": -2,
+      "total_cross_over_diagonal": "-2/33",
+      "total_cross_over_mass_squared": "-2/16605625"
+    },
+    {
+      "cutoff": 100000000,
+      "parent": 2,
+      "variant": "full",
+      "mass": 12499999,
+      "slice_masses": [
+        8333333,
+        4166666
+      ],
+      "slice_characters": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/156249975000001",
+      "weighted_level3_variance": "1/52083322916667",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/156249975000001",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/156249975000001"
+    },
+    {
+      "cutoff": 100000000,
+      "parent": 1,
+      "variant": "full",
+      "mass": 15625001,
+      "slice_masses": [
+        8333333,
+        4166667,
+        2083334,
+        1041667
+      ],
+      "slice_characters": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "diagonal": 3,
+      "joint": 1,
+      "normalized_joint_energy": "1/244140656250001",
+      "weighted_level3_variance": "27083333/406901181640627083333",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/244140656250001",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/244140656250001",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-2/244140656250001",
+          "over_pair_diagonal": "-1"
+        }
+      ],
+      "total_cross_term": -2,
+      "total_cross_over_diagonal": "-2/3",
+      "total_cross_over_mass_squared": "-2/244140656250001"
+    },
+    {
+      "cutoff": 100000000,
+      "parent": 2,
+      "variant": "transported",
+      "mass": 32552,
+      "slice_masses": [
+        16276,
+        16276
+      ],
+      "slice_characters": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/1059632704",
+      "weighted_level3_variance": "1/397362264",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/1059632704",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/1059632704"
+    },
+    {
+      "cutoff": 100000000,
+      "parent": 1,
+      "variant": "transported",
+      "mass": 40692,
+      "slice_masses": [
+        16276,
+        16277,
+        4070,
+        4069
+      ],
+      "slice_characters": [
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "diagonal": 4,
+      "joint": 0,
+      "normalized_joint_energy": "0",
+      "weighted_level3_variance": "32557/3234727558920",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-1/827919432",
+          "over_pair_diagonal": "-1"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/1655838864",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/1655838864",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/1655838864",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/1655838864",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-1/827919432",
+          "over_pair_diagonal": "-1"
+        }
+      ],
+      "total_cross_term": -4,
+      "total_cross_over_diagonal": "-1",
+      "total_cross_over_mass_squared": "-1/413959716"
+    },
+    {
+      "cutoff": 100000000,
+      "parent": 2,
+      "variant": "direct_sparse_image",
+      "mass": 32559,
+      "slice_masses": [
+        21705,
+        10854
+      ],
+      "slice_characters": [
+        [
+          2,
+          -2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "diagonal": 12,
+      "joint": 12,
+      "normalized_joint_energy": "4/353362827",
+      "weighted_level3_variance": "8/706693095",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": 0,
+      "total_cross_over_diagonal": "0",
+      "total_cross_over_mass_squared": "0"
+    },
+    {
+      "cutoff": 100000000,
+      "parent": 1,
+      "variant": "direct_sparse_image",
+      "mass": 40697,
+      "slice_masses": [
+        21702,
+        10853,
+        5428,
+        2714
+      ],
+      "slice_characters": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          -2,
+          -3
+        ],
+        [
+          -3,
+          -1
+        ]
+      ],
+      "diagonal": 18,
+      "joint": 49,
+      "normalized_joint_energy": "49/1656245809",
+      "weighted_level3_variance": "291149813/4335813080739058",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 9,
+          "over_mass_squared": "9/1656245809",
+          "over_pair_diagonal": "9/10"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 9,
+          "over_mass_squared": "9/1656245809",
+          "over_pair_diagonal": "9/10"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/1656245809",
+          "over_pair_diagonal": "1/8"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/1656245809",
+          "over_pair_diagonal": "-1/8"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 13,
+          "over_mass_squared": "13/1656245809",
+          "over_pair_diagonal": "13/14"
+        }
+      ],
+      "total_cross_term": 31,
+      "total_cross_over_diagonal": "31/18",
+      "total_cross_over_mass_squared": "31/1656245809"
+    },
+    {
+      "cutoff": 200000000,
+      "parent": 2,
+      "variant": "full",
+      "mass": 24999999,
+      "slice_masses": [
+        16666666,
+        8333333
+      ],
+      "slice_characters": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 0,
+      "normalized_joint_energy": "0",
+      "weighted_level3_variance": "1/208333316666667",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -2,
+          "over_mass_squared": "-2/624999950000001",
+          "over_pair_diagonal": "-1"
+        }
+      ],
+      "total_cross_term": -2,
+      "total_cross_over_diagonal": "-1",
+      "total_cross_over_mass_squared": "-2/624999950000001"
+    },
+    {
+      "cutoff": 200000000,
+      "parent": 1,
+      "variant": "full",
+      "mass": 31250001,
+      "slice_masses": [
+        16666667,
+        8333334,
+        4166667,
+        2083333
+      ],
+      "slice_characters": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 3,
+      "normalized_joint_energy": "1/325520854166667",
+      "weighted_level3_variance": "12500000/1085069327256936111111",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 1,
+          "over_mass_squared": "1/976562562500001",
+          "over_pair_diagonal": "1/2"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": 1,
+      "total_cross_over_diagonal": "1/2",
+      "total_cross_over_mass_squared": "1/976562562500001"
+    },
+    {
+      "cutoff": 200000000,
+      "parent": 2,
+      "variant": "transported",
+      "mass": 65104,
+      "slice_masses": [
+        32552,
+        32552
+      ],
+      "slice_characters": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/4238530816",
+      "weighted_level3_variance": "1/1589449056",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/4238530816",
+          "over_pair_diagonal": "-1/2"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/4238530816"
+    },
+    {
+      "cutoff": 200000000,
+      "parent": 1,
+      "variant": "transported",
+      "mass": 81382,
+      "slice_masses": [
+        32552,
+        32553,
+        8139,
+        8138
+      ],
+      "slice_characters": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "diagonal": 2,
+      "joint": 1,
+      "normalized_joint_energy": "1/6623029924",
+      "weighted_level3_variance": "5/3973720296",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": -1,
+          "over_mass_squared": "-1/6623029924",
+          "over_pair_diagonal": "-1/2"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": null
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 0,
+          "over_mass_squared": "0",
+          "over_pair_diagonal": "0"
+        }
+      ],
+      "total_cross_term": -1,
+      "total_cross_over_diagonal": "-1/2",
+      "total_cross_over_mass_squared": "-1/6623029924"
+    },
+    {
+      "cutoff": 200000000,
+      "parent": 2,
+      "variant": "direct_sparse_image",
+      "mass": 65112,
+      "slice_masses": [
+        43406,
+        21706
+      ],
+      "slice_characters": [
+        [
+          0,
+          -1
+        ],
+        [
+          -6,
+          -5
+        ]
+      ],
+      "diagonal": 32,
+      "joint": 21,
+      "normalized_joint_energy": "7/1413190848",
+      "weighted_level3_variance": "113941/7668326806404",
+      "pairwise": [
+        {
+          "parents": [
+            8,
+            4
+          ],
+          "cross_term": -11,
+          "over_mass_squared": "-11/4239572544",
+          "over_pair_diagonal": "-11/32"
+        }
+      ],
+      "total_cross_term": -11,
+      "total_cross_over_diagonal": "-11/32",
+      "total_cross_over_mass_squared": "-11/4239572544"
+    },
+    {
+      "cutoff": 200000000,
+      "parent": 1,
+      "variant": "direct_sparse_image",
+      "mass": 81386,
+      "slice_masses": [
+        43403,
+        21704,
+        10853,
+        5426
+      ],
+      "slice_characters": [
+        [
+          -4,
+          0
+        ],
+        [
+          -1,
+          -3
+        ],
+        [
+          0,
+          -4
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "diagonal": 43,
+      "joint": 73,
+      "normalized_joint_energy": "73/6623680996",
+      "weighted_level3_variance": "29675369041/1248102622520417544",
+      "pairwise": [
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "cross_term": -4,
+          "over_mass_squared": "-1/1655920249",
+          "over_pair_diagonal": "-4/23"
+        },
+        {
+          "parents": [
+            2,
+            5
+          ],
+          "cross_term": 32,
+          "over_mass_squared": "8/1655920249",
+          "over_pair_diagonal": "1"
+        },
+        {
+          "parents": [
+            2,
+            7
+          ],
+          "cross_term": 8,
+          "over_mass_squared": "2/1655920249",
+          "over_pair_diagonal": "2/5"
+        },
+        {
+          "parents": [
+            1,
+            5
+          ],
+          "cross_term": -4,
+          "over_mass_squared": "-1/1655920249",
+          "over_pair_diagonal": "-4/23"
+        },
+        {
+          "parents": [
+            1,
+            7
+          ],
+          "cross_term": -10,
+          "over_mass_squared": "-5/3311840498",
+          "over_pair_diagonal": "-10/11"
+        },
+        {
+          "parents": [
+            5,
+            7
+          ],
+          "cross_term": 8,
+          "over_mass_squared": "2/1655920249",
+          "over_pair_diagonal": "2/5"
+        }
+      ],
+      "total_cross_term": 30,
+      "total_cross_over_diagonal": "30/43",
+      "total_cross_over_mass_squared": "15/3311840498"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "threads": 24,
+  "odd_samples": 100000000,
+  "first_odd": 1,
+  "last_odd": 199999999,
+  "overflow_count": 0,
+  "violations": 0,
+  "global_residue_count_checks": 729,
+  "scan_annuli": 329,
+  "eligible_landings": 64100865,
+  "discrepancy_annuli": 6,
+  "exact_marginal_checks": 96,
+  "slice_partition_and_centering_checks": 168,
+  "discrepancy_identities": 24,
+  "weighted_upper_bounds": 24,
+  "full_predicate_fiber_bounds": 30618,
+  "weight_comparison_tolerance": 1e-85,
+  "timings_seconds": {"scan_and_mass": 0.547527943, "sums_and_schedule": 0.47343955, "total": 1.020967493},
+  "schedule": [
+    {"log2_M": 540, "top_band_upper": 0.8461069483318855, "sliced_odd_margin": 0.9999999999999998, "full_top_budget_margin": 1.17690992404918},
+    {"log2_M": 1080, "top_band_upper": 0.976316928648275, "sliced_odd_margin": 1, "full_top_budget_margin": 1.034673941183248},
+    {"log2_M": 2880, "top_band_upper": 0.9999537440012662, "sliced_odd_margin": 1, "full_top_budget_margin": 1.010096575214938},
+    {"log2_M": 5760, "top_band_upper": 0.9999999978603826, "sliced_odd_margin": 1, "full_top_budget_margin": 1.010050253395909},
+    {"log2_M": 10000, "top_band_upper": 0.9999999999999991, "sliced_odd_margin": 1, "full_top_budget_margin": 1.010050251256282}
+  ]
+}

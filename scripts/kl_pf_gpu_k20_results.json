@@ -1,0 +1,15 @@
+{
+  "k": 20,
+  "mod_3_k": 3486784401,
+  "m": 2324522934,
+  "pf_lo": 0.9149375,
+  "pf_hi": 0.91496875,
+  "cert_alpha": 0.9145,
+  "exact_p": 1829,
+  "exact_q": 2000,
+  "exact_D": 100000000,
+  "scale_S": 1000000000,
+  "exact_verified": true,
+  "verify_output": "VERIFY_F24 k=20 ok=true min_rel_slack=8.06449138171e-05 min_W=52803040 max_W=418210937500",
+  "elapsed_s": 1036.052
+}

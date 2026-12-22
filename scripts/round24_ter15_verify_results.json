@@ -1,0 +1,48 @@
+{
+  "verified": true,
+  "threads": 24,
+  "odd_samples": 100000000,
+  "overflow_count": 0,
+  "violations": 0,
+  "harmonic_mantissa_bits": 64,
+  "annuli": [
+    {"M": 4096, "M_prime": 4450, "m": 1, "K": 4},
+    {"M": 20000, "M_prime": 21000, "m": 1, "K": 4},
+    {"M": 65536, "M_prime": 72000, "m": 2, "K": 3},
+    {"M": 120000, "M_prime": 145000, "m": 2, "K": 5},
+    {"M": 1048576, "M_prime": 1350000, "m": 3, "K": 4},
+    {"M": 1500000, "M_prime": 1875000, "m": 3, "K": 5},
+    {"M": 16777216, "M_prime": 17500000, "m": 4, "K": 3},
+    {"M": 34000000, "M_prime": 35000000, "m": 4, "K": 5}
+  ],
+  "checks": {
+    "scaling_c3": {"count": 100000000, "violations": 0},
+    "lower_band_c3": {"count": 85546875, "violations": 0},
+    "scaling_c6": {"count": 100000000, "violations": 0},
+    "lower_band_c6": {"count": 89494304, "violations": 0},
+    "scaling_c9": {"count": 100000000, "violations": 0},
+    "lower_band_c9": {"count": 92420368, "violations": 0},
+    "scaling_c12": {"count": 100000000, "violations": 0},
+    "lower_band_c12": {"count": 94492836, "violations": 0},
+    "exact_odd_periods": {"count": 64, "violations": 0},
+    "interval_harmonic": {"count": 504, "violations": 0},
+    "annulus_parameters": {"count": 8, "violations": 0},
+    "annulus_harmonic": {"count": 40, "violations": 0},
+    "annulus_interval_harmonic": {"count": 16, "violations": 0},
+    "band_landings": {"count": 909985, "violations": 0},
+    "schedule": {"count": 11, "violations": 0},
+    "coverage": {"count": 5, "violations": 0}
+  },
+  "slow_sources": 230583,
+  "fast_sources": 75445,
+  "theta": 0.99,
+  "schedule": [
+    {"log2_M": 180, "m": 10, "K": 18, "contraction": 0.6448619911783825, "slow_bound": 0.491968292740112, "fast_bound": 0.1026419693779943, "period_error_bound": 1.577721810442024e-30, "log2_period_error_bound": -99, "slack": 3.814697265625e-06},
+    {"log2_M": 360, "m": 20, "K": 36, "contraction": 0.4158438150300201, "slow_bound": 0.3840974740064714, "fast_bound": 0.02229235308285811, "period_error_bound": 1.244603055572228e-60, "log2_period_error_bound": -199, "slack": 1.455191522836685e-11},
+    {"log2_M": 720, "m": 40, "K": 72, "contraction": 0.1729260784936888, "slow_bound": 0.1170631296234007, "fast_bound": 0.0005257603020917813, "period_error_bound": 7.745183829698637e-121, "log2_period_error_bound": -399, "slack": 2.117582368135751e-22},
+    {"log2_M": 1440, "m": 80, "K": 144, "contraction": 0.02990342862320541, "slow_bound": 0.00543685178693588, "fast_bound": 1.462249737184587e-07, "period_error_bound": 2.999393627791262e-241, "log2_period_error_bound": -799, "slack": 4.484155085839415e-44},
+    {"log2_M": 2880, "m": 160, "K": 288, "contraction": 0.0008942150434231408, "slow_bound": 5.863706511464099e-06, "fast_bound": 5.65534465899441e-15, "period_error_bound": 4.498181067217413e-482, "log2_period_error_bound": -1599, "slack": 2.010764683385949e-87},
+    {"log2_M": 5760, "m": 320, "K": 576, "contraction": 7.996205438842496e-07, "slow_bound": 3.410292983094503e-12, "fast_bound": 4.229647098518312e-30, "period_error_bound": 1.011681645673659e-963, "log2_period_error_bound": -3199, "slack": 4.043174611952195e-174}
+  ],
+  "timings_seconds": {"odd_scan": 0.730776737, "probabilities_and_harmonic": 0.590279313, "schedule": 6.467e-06, "total": 1.321062517}
+}
